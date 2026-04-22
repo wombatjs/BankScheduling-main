@@ -39,6 +39,14 @@ function AdminLogin() {
     <div className={page}>
       <section className="mx-auto max-w-xl">
         <div className={card}>
+          <div className="inline-flex rounded-[26px] bg-white px-4 py-3 shadow-[0_16px_32px_rgba(15,50,33,0.08)]">
+            <img
+              src="/commercelogo.jpg"
+              alt="Commerce Bank"
+              className="h-16 w-auto object-contain sm:h-20"
+            />
+          </div>
+
           <div className="inline-flex items-center gap-2 rounded-full bg-[rgba(0,102,60,0.12)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--brand-strong)]">
             <ShieldCheck size={16} />
             Admin access

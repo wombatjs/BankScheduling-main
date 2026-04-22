@@ -1,5 +1,5 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { Building2, Home, Sparkles } from 'lucide-react';
+import { Home, Sparkles } from 'lucide-react';
 
 const shell = "min-h-screen bg-transparent";
 
@@ -7,9 +7,9 @@ const navWrap = "sticky top-0 z-20 border-b border-[var(--line)] bg-[rgba(248,25
 
 const navContent = "mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8";
 
-const brand = "inline-flex items-center gap-3 rounded-full border border-[rgba(255,255,255,0.25)] bg-[linear-gradient(145deg,rgba(1,77,51,0.98),rgba(0,120,75,0.92))] px-4 py-2 text-sm font-semibold tracking-[0.08em] text-white shadow-[0_16px_40px_rgba(1,77,51,0.18)]";
+const brand = "inline-flex items-center rounded-[30px] border border-[rgba(255,255,255,0.25)] bg-[linear-gradient(145deg,rgba(1,77,51,0.98),rgba(0,120,75,0.92))] px-3 py-2.5 shadow-[0_16px_40px_rgba(1,77,51,0.18)]";
 
-const brandMark = "inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/15";
+const brandImageWrap = "flex h-16 items-center justify-center rounded-[22px] bg-white px-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)]";
 
 const navLinks = "flex flex-wrap items-center gap-2";
 
@@ -29,10 +29,13 @@ function AppLayout() {
       <header className={navWrap}>
         <div className={navContent}>
           <Link to="/" className={brand}>
-            <span className={brandMark}>
-              <Building2 size={18} />
+            <span className={brandImageWrap}>
+              <img
+                src="/commercelogo.jpg"
+                alt="Commerce Bank"
+                className="h-12 w-auto object-contain"
+              />
             </span>
-            Commerce Bank Appointments
           </Link>
 
           <nav className={navLinks}>
